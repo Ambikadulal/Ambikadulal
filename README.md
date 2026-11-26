@@ -2,7 +2,7 @@
 <h3 align="center">Technical Project Manager  • Engineering Manager  • Lead Mobile Engineer  • Flutter Specialist • On-Device AI • Nepal 🇳🇵</h3>
 
 <p align="center">
-  Leading cross-functional teams, building scalable mobile products, and shipping on-device AI experiences.
+  Leading cross-functional teams, building scalable mobile products, and shipping on-device AI experiences, Free Mobile APP Concept Validation Serivices.
 </p>
 
 <p align="center">
