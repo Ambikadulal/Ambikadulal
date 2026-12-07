@@ -43,15 +43,15 @@
 | Area | Skills |
 |---|---|
 | 📱 Mobile Development | Flutter, Dart, mobile-first cross-platform architecture | consultation services for technology selection
-| 🤖 On-Device AI | Gemma (local inference), Supertonic (voice), Generative UI (Gen UI) flows, local LLM Flutter apps |
-| 🧑‍🤝‍🧑 Project & Team Management | Agile, Scrum, sprint planning, 10+ member team leadership, full project ownership |
-| ☁️ Cloud & Infrastructure | AWS account setup & management, data hub account creation/provisioning flows |
-| 📲 Platform Accounts | Android (Play Console) & iOS (App Store Connect) developer account setup, release & compliance management |
-| 🔥 Backend-as-a-Service | Firebase, Supabase |
-| 🏗️ Architecture | Scalable systems, state management, clean architecture |
-| 🔌 Integration | API design & integration, performance optimization |
+| 🤖 On-Device AI | Gemma (local inference), Supertonic (voice), Generative UI (Gen UI) flows, local LLM Flutter apps 
+| 🧑‍🤝‍🧑 Project & Team Management | Agile, Scrum, sprint planning, 10+ member team leadership, full project ownership 
+| ☁️ Cloud & Infrastructure | AWS account setup & management, data hub account creation/provisioning flows 
+| 📲 Platform Accounts | Android (Play Console) & iOS (App Store Connect) developer account setup, release & compliance management 
+| 🔥 Backend-as-a-Service | Firebase, Supabase 
+| 🏗️ Architecture | Scalable systems, state management, clean architecture 
+| 🔌 Integration | API design & integration, performance optimization 
 | 🗄️ Data | SQLite, SQL |
-| 🧪 Quality | Debugging, testing, production readiness |
+| 🧪 Quality | Debugging, testing, production readiness 
 
 
 ### 💻 Tech Stack
