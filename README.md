@@ -113,3 +113,6 @@
 - 🤝 **Open for:** Consulting · Collaboration · Startups · Technical Talks · Mentorship · Workshops · Hiring Support
 
 > *"Build solutions that scale, write code that lasts, and share knowledge that empowers."*
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------
